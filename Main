@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Main
+{
+	public static void main(String[] args) {
+		System.out.println("bem-vindo ao nosso conversor de temperatura!");
+	    	System.out.println("clique 1 e enter.");
+	
+		
+		Scanner input = new Scanner(System.in);
+	
+		int escolha = input.nextInt();
+	
+	    System.out.print("Digite a temperatura em Celsius: ");
+        double celsius = input.nextDouble();
+
+        double converte;
+        
+        converte = (celsius * 1.8) + 32;
+            
+        System.out.println(celsius + "C = " + converte + "F");
+            
+	
+		
+	}
+}
